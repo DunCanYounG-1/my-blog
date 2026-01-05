@@ -37,7 +37,7 @@ export const siteConfig: SiteConfig = {
 	},
 	background: {
 		enable: true, // 启用背景图片
-		src: "", // 背景图片 URL（支持 HTTPS）
+		src: "/paperwall_3.jpg", // 背景图片 URL（支持 HTTPS）
 		position: "center", // 背景位置：'top', 'center', 'bottom'
 		size: "cover", // 背景大小：'cover', 'contain', 'auto'
 		repeat: "no-repeat", // 背景重复：'no-repeat', 'repeat', 'repeat-x', 'repeat-y'
