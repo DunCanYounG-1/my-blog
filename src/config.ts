@@ -123,7 +123,7 @@ export const expressiveCodeConfig: ExpressiveCodeConfig = {
 
 export const gitHubEditConfig: GitHubEditConfig = {
 	enable: true,
-	baseUrl: "https://github.com/afoim/fuwari/blob/main/src/content/posts",
+	baseUrl: "https://github.com/DunCanYounG-1/my-blog/blob/master/src/content/posts",
 };
 
 // todoConfig 已从此处移除
