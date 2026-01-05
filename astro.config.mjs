@@ -33,7 +33,7 @@ export default defineConfig({
       image: {
     service: passthroughImageService()
   },
-    site: "https://nuiziyyds.com",
+    site: "https://duncany.vercel.app",
     base: "/",
     trailingSlash: "always",
     output: "static",
